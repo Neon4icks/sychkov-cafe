@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кафе «Сычков» — Ковылкино | Меню, бизнес-ланчи и контакты</title>
+  <meta
+    name="description"
+    content="Уютное кафе «Сычков» в Ковылкино. Европейская и домашняя кухня, бизнес-ланчи, кофе и десерты. Ежедневно с 11:00 до 23:00."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">С</span>
+        <div>
+          <span class="brand-name">Сычков</span>
+          <span class="brand-city">Кафе • Ковылкино</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about">О кафе</a>
+        <a href="#gallery">Атмосфера</a>
+        <a href="#menu">Меню</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-trigger" id="cart-open" aria-label="Предзаказ">
+          <span>🍽 Предзаказ</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        <a href="tel:+79376750005" class="btn btn-primary btn-sm">📞 Позвонить</a>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <a
+          href="https://yandex.ru/maps/org/sychkov/244542490053/?ll=43.950045%2C54.033966&z=13.28"
+          target="_blank"
+          rel="noopener"
+          class="rating-pill"
+        >
+          <span class="stars">★★★★★</span>
+          <span><strong>4.8</strong> на Яндекс Картах • 200+ оценок</span>
+        </a>
+
+        <h1>Уютное семейное кафе <em>«Сычков»</em> в самом сердце Ковылкино</h1>
+
+        <p class="hero-lead">
+          Европейская и домашняя кухня, щедрые порции, ароматный кофе,
+          нежные десерты и душевная атмосфера. Заходите на сытный бизнес-ланч,
+          семейный ужин или тёплую встречу с друзьями.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-primary btn-lg">Открыть меню</a>
+          <a href="tel:+79376750005" class="btn btn-outline btn-lg">
+            📞 +7 (937) 675-00-05
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-label">Режим работы</span>
+            <strong>Ежедневно, 11:00 – 23:00</strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Адрес</span>
+            <strong>ул. Большевистская, 25А</strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Средний чек</span>
+            <strong>500 – 1 000 ₽</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-photo-frame">
+          <img
+            src="images/hero-cafe.jpg"
+            alt="Уютный интерьер кафе Сычков в тёплом вечернем свете"
+            class="hero-photo"
+          />
+          <div class="photo-caption-badge">
+            <div>
+              <span class="caption-label">Бизнес-ланч днём</span>
+              <strong>от 380 ₽</strong>
+            </div>
+            <span class="caption-divider"></span>
+            <div>
+              <span class="caption-label">Кухня</span>
+              <strong>Европейская и домашняя</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Почему выбирают нас</span>
+        <h2>Атмосфера, в которую хочется вернуться</h2>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon">🍲</div>
+          <h3>Домашняя и европейская кухня</h3>
+          <p>
+            От наваристого борща, пельменей и вареников до хрустящих баклажанов,
+            «Цезаря» и сочных бургеров.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">✨</div>
+          <h3>Стильный и уютный интерьер</h3>
+          <p>
+            Современная душевная обстановка, в которой приятно провести
+            романтический ужин, встречу с друзьями или семейный вечер.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">☕</div>
+          <h3>Кофе и десерты</h3>
+          <p>
+            Варим насыщенный флэт уайт и капучино, готовим молочные коктейли,
+            подаём нежные чизкейки и пирожные в стаканчиках.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🍽</div>
+          <h3>Сытные бизнес-ланчи</h3>
+          <p>
+            Полноценный комплексный обед днём от 380 ₽ — вкусно, сытно и по
+            доступной цене.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial Showcase -->
+  <section class="section showcase-section" id="gallery">
+    <div class="container">
+      <div class="showcase-grid">
+        <div class="showcase-card">
+          <img
+            src="images/dishes-savory.jpg"
+            alt="Салат Цезарь, хрустящие баклажаны и домашние пельмени"
+            loading="lazy"
+          />
+          <div class="showcase-overlay">
+            <span class="showcase-tag">Кухня</span>
+            <h3>Хиты гостей — сытные и свежие блюда</h3>
+            <p>Салат «Цезарь», хрустящие баклажаны, блины с сёмгой, пельмени и вареники.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card">
+          <img
+            src="images/desserts-coffee.jpg"
+            alt="Флэт уайт, чизкейк с ягодами и пирожное в стакане"
+            loading="lazy"
+          />
+          <div class="showcase-overlay">
+            <span class="showcase-tag">Кофейня и десерты</span>
+            <h3>Идеально для сладкой паузы</h3>
+            <p>Ароматный флэт уайт, сливочные чизкейки, трайфлы в стакане и молочные коктейли.</p>
+          </div>
+        </div>
+      </div>
+      <p class="illustrative-note">
+        Изображения на сайте носят иллюстративный характер. Актуальную подачу и сезонные новинки смотрите в нашей группе ВКонтакте.
+      </p>
+    </div>
+  </section>
+
+  <!-- Interactive Menu -->
+  <section class="section section-alt" id="menu">
+    <div class="container">
+      <div class="section-head menu-head">
+        <div>
+          <span class="eyebrow">Популярные позиции</span>
+          <h2>Меню кафе «Сычков»</h2>
+          <p class="section-note">
+            Цены и граммовки носят ориентировочный информационный характер (не является публичной офертой, ст. 437 ГК РФ). Актуальный прайс уточняйте в кафе.
+          </p>
+        </div>
+
+        <div class="menu-tabs" id="menu-tabs" role="tablist">
+          <button class="tab active" data-cat="all">Все блюда</button>
+          <button class="tab" data-cat="salads">Салаты и завтраки</button>
+          <button class="tab" data-cat="hot">Горячее и супы</button>
+          <button class="tab" data-cat="desserts">Десерты</button>
+          <button class="tab" data-cat="drinks">Напитки</button>
+        </div>
+      </div>
+
+      <div class="menu-grid" id="menu-grid"></div>
+    </div>
+  </section>
+
+  <!-- Dark Espresso Banner -->
+  <section class="banner-section">
+    <div class="container">
+      <div class="dark-banner">
+        <div>
+          <span class="eyebrow eyebrow-light">Семейный отдых и праздники</span>
+          <h2>Планируете ужин, день рождения или встречу?</h2>
+          <p>
+            Позвоните нам заранее — подготовим уютный столик для вашей компании,
+            чтобы вечер прошёл комфортно и душевно.
+          </p>
+        </div>
+        <div class="banner-actions">
+          <a href="tel:+79376750005" class="btn btn-primary btn-lg">📞 +7 (937) 675-00-05</a>
+          <a
+            href="https://vk.ru/id855217031"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-light-outline btn-lg"
+          >
+            Написать в ВК ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-head reviews-head">
+        <div>
+          <span class="eyebrow">По открытым отзывам на Яндекс Картах</span>
+          <h2>За что гости ценят «Сычков»</h2>
+        </div>
+        <a
+          href="https://yandex.ru/maps/org/sychkov/244542490053/?ll=43.950045%2C54.033966&z=13.28"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-outline"
+        >
+          Читать все 130+ отзывов ↗
+        </a>
+      </div>
+
+      <div class="reviews-layout">
+        <div class="reviews-highlights">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <h3>Вкусная кухня и щедрые порции</h3>
+            <p>
+              В отзывах чаще всего рекомендуют салат «Цезарь», хрустящие баклажаны,
+              блины с сёмгой, домашние пельмени и вареники.
+            </p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <h3>Стильный и душевный интерьер</h3>
+            <p>
+              Гости отмечают современную уютную обстановку, комфортную для встреч с
+              друзьями, деловых обедов и тёплых семейных ужинов.
+            </p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <h3>Отличный кофе и десерты</h3>
+            <p>
+              Посетители отдельно хвалят флэт уайт, нежные чизкейки, пирожные в
+              стаканчиках и вежливое обслуживание персонала.
+            </p>
+          </article>
+        </div>
+
+        <div class="yandex-reviews-widget">
+          <iframe
+            title="Отзывы о кафе Сычков на Яндекс Картах"
+            src="https://yandex.ru/maps-reviews-widget/244542490053?comments"
+            loading="lazy"
+          ></iframe>
+          <a
+            href="https://yandex.ru/maps/org/sychkov/244542490053/"
+            target="_blank"
+            rel="noopener"
+            class="yandex-widget-link"
+          >
+            Кафе «Сычков» на карте Ковылкина — Яндекс Карты
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacts -->
+  <section class="section section-alt" id="contacts">
+    <div class="container contacts-grid">
+      <div class="contacts-info">
+        <span class="eyebrow">Ждём вас в гости</span>
+        <h2>Контакты и как добраться</h2>
+
+        <div class="contact-list">
+          <div class="contact-row">
+            <span class="contact-icon">📍</span>
+            <div>
+              <span class="meta-label">Адрес</span>
+              <strong>Республика Мордовия, г. Ковылкино, ул. Большевистская, 25А</strong>
+              <span class="contact-sub">Ориентир — ул. Ленина, 2А</span>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-icon">🕒</span>
+            <div>
+              <span class="meta-label">График работы</span>
+              <strong>Ежедневно с 11:00 до 23:00</strong>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-icon">📞</span>
+            <div>
+              <span class="meta-label">Телефон для брони и заказов</span>
+              <a href="tel:+79376750005" class="contact-link">+7 (937) 675-00-05</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-buttons">
+          <a href="tel:+79376750005" class="btn btn-primary">📞 Позвонить</a>
+          <a
+            href="https://vk.ru/id855217031"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-outline"
+          >
+            Написать во ВКонтакте ↗
+          </a>
+          <a
+            href="https://yandex.ru/maps/org/sychkov/244542490053/?ll=43.950045%2C54.033966&z=13.28"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-outline"
+          >
+            Маршрут на карте ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="map-card">
+        <iframe
+          title="Кафе Сычков на Яндекс Картах"
+          src="https://yandex.ru/map-widget/v1/?ll=43.950045%2C54.033966&z=15&pt=43.950045,54.033966,pm2rdm"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="brand">
+          <span class="brand-mark">С</span>
+          <div>
+            <span class="brand-name">Кафе «Сычков»</span>
+            <span class="brand-city">г. Ковылкино, ул. Большевистская, 25А</span>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://vk.ru/id855217031" target="_blank" rel="noopener">ВКонтакте</a>
+          <a
+            href="https://yandex.ru/maps/org/sychkov/244542490053/?ll=43.950045%2C54.033966&z=13.28"
+            target="_blank"
+            rel="noopener"
+          >
+            Яндекс Карты
+          </a>
+          <a href="tel:+79376750005">+7 (937) 675-00-05</a>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p>
+          © 2026 Кафе «Сычков». Информация на сайте носит исключительно информационный характер и не является публичной офертой, определяемой положениями ст. 437 ГК РФ. Изображения блюд и интерьера носят иллюстративный характер.
+        </p>
+        <div class="legal-links">
+          <button class="link-btn" data-open-legal="privacy">Политика конфиденциальности (152-ФЗ)</button>
+          <button class="link-btn" data-open-legal="terms">Пользовательское соглашение и реквизиты</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Preorder Modal -->
+  <div class="modal-backdrop" id="cart-modal" aria-hidden="true">
+    <div class="modal">
+      <button class="modal-close" data-close-modal aria-label="Закрыть">✕</button>
+      <h3>Ваш предзаказ</h3>
+      <p class="modal-sub">Соберите блюда, чтобы быстро продиктовать по телефону или отправить в ВК.</p>
+
+      <div id="cart-items" class="cart-items"></div>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Ориентировочная сумма:</span>
+          <strong id="cart-total">0 ₽</strong>
+        </div>
+        <div class="result-actions">
+          <button class="btn btn-outline" id="copy-cart">📋 Скопировать список</button>
+          <a href="https://vk.ru/id855217031" target="_blank" rel="noopener" class="btn btn-primary">
+            Отправить в ВК ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal (Privacy Policy & Terms) -->
+  <div class="modal-backdrop" id="legal-modal" aria-hidden="true">
+    <div class="modal modal-wide">
+      <button class="modal-close" data-close-modal aria-label="Закрыть">✕</button>
+      <div id="legal-content" class="legal-content"></div>
+    </div>
+  </div>
+
+  <!-- Cookie Notice -->
+  <div class="cookie-banner hidden" id="cookie-banner" role="dialog" aria-label="Уведомление о cookie">
+    <p>
+      Мы используем технические файлы cookie и виджет Яндекс Карт для корректной работы сайта. Продолжая пользоваться сайтом, вы соглашаетесь с
+      <button type="button" class="inline-link" data-open-legal="privacy">Политикой конфиденциальности</button>.
+    </p>
+    <button class="btn btn-primary btn-sm" id="cookie-accept">Понятно</button>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
